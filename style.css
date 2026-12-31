@@ -62,3 +62,8 @@
 .mobile-head .brand .brand-mark{width:125px}
 .rail nav{margin-top:76px}
 @media(max-height:640px) and (min-width:761px){.rail nav{margin-top:45px}}
+
+/* Use the same official emblem in the footer. */
+footer .brand{display:block;width:143px;max-width:100%}
+footer .brand .brand-mark{width:100%;margin:0}
+@media(max-width:760px){footer .brand{width:125px}}
