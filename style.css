@@ -55,3 +55,10 @@
 @media(max-width:1050px){.brand .brand-mark{width:min(100%,142px)}}
 @media(max-width:760px){.mobile-head{padding-block:14px}.mobile-head .brand .brand-mark{width:93px;margin-bottom:8px}.mobile-head .brand{font-size:25px}.mobile-head .brand-sub{margin-top:8px}}
 @media(max-height:640px) and (min-width:761px){.rail{padding-block:25px}.rail nav{margin-top:35px;gap:14px}.rail-bottom{gap:10px}}
+
+/* The official emblem already includes the studio name. */
+.rail .brand .brand-mark,.mobile-head .brand .brand-mark{margin-bottom:0}
+.rail .brand .brand-mark{width:min(100%,162px)}
+.mobile-head .brand .brand-mark{width:125px}
+.rail nav{margin-top:76px}
+@media(max-height:640px) and (min-width:761px){.rail nav{margin-top:45px}}
