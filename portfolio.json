@@ -9,16 +9,16 @@
         {
           "category": "eskuvoi-fotozas",
           "title": "Esküvői fotózás",
-          "file": "assets/photos/eskuvoi-fotozas-153.webp",
-          "index": 153,
+          "file": "assets/photos/eskuvoi-fotozas-266.webp",
+          "index": 266,
           "width": 2048,
           "height": 1367
         },
         {
           "category": "eskuvoi-fotozas",
           "title": "Esküvői fotózás",
-          "file": "assets/photos/eskuvoi-fotozas-266.webp",
-          "index": 266,
+          "file": "assets/photos/eskuvoi-fotozas-153.webp",
+          "index": 153,
           "width": 2048,
           "height": 1367
         },
@@ -63,16 +63,16 @@
         {
           "category": "paros-fotozas",
           "title": "Páros fotózás",
-          "file": "assets/photos/paros-fotozas-154.webp",
-          "index": 154,
+          "file": "assets/photos/paros-fotozas-180.webp",
+          "index": 180,
           "width": 2048,
           "height": 1367
         },
         {
           "category": "paros-fotozas",
           "title": "Páros fotózás",
-          "file": "assets/photos/paros-fotozas-180.webp",
-          "index": 180,
+          "file": "assets/photos/paros-fotozas-154.webp",
+          "index": 154,
           "width": 2048,
           "height": 1367
         },
@@ -105,6 +105,14 @@
           "title": "Páros fotózás",
           "file": "assets/photos/paros-fotozas-337.webp",
           "index": 337,
+          "width": 2048,
+          "height": 1367
+        },
+        {
+          "category": "paros-fotozas",
+          "title": "Páros fotózás",
+          "file": "assets/photos/ujszulott-fotozas-155.webp",
+          "index": 155,
           "width": 2048,
           "height": 1367
         }
@@ -155,8 +163,8 @@
         {
           "category": "ujszulott-fotozas",
           "title": "Újszülött- és babafotózás",
-          "file": "assets/photos/ujszulott-fotozas-155.webp",
-          "index": 155,
+          "file": "assets/photos/ujszulott-fotozas-342.webp",
+          "index": 342,
           "width": 2048,
           "height": 1367
         },
@@ -235,14 +243,6 @@
         {
           "category": "ujszulott-fotozas",
           "title": "Újszülött- és babafotózás",
-          "file": "assets/photos/ujszulott-fotozas-342.webp",
-          "index": 342,
-          "width": 2048,
-          "height": 1367
-        },
-        {
-          "category": "ujszulott-fotozas",
-          "title": "Újszülött- és babafotózás",
           "file": "assets/photos/ujszulott-fotozas-355.webp",
           "index": 355,
           "width": 2048,
@@ -278,6 +278,14 @@
       "title": "Családi fotózás",
       "description": "Őszinte együttlétek, közös emlékek, több generáció.",
       "photos": [
+        {
+          "category": "csaladi-fotozas",
+          "title": "Családi fotózás",
+          "file": "assets/photos/csaladi-fotozas-301.webp",
+          "index": 301,
+          "width": 2048,
+          "height": 1365
+        },
         {
           "category": "csaladi-fotozas",
           "title": "Családi fotózás",
@@ -449,14 +457,6 @@
         {
           "category": "csaladi-fotozas",
           "title": "Családi fotózás",
-          "file": "assets/photos/csaladi-fotozas-301.webp",
-          "index": 301,
-          "width": 2048,
-          "height": 1365
-        },
-        {
-          "category": "csaladi-fotozas",
-          "title": "Családi fotózás",
           "file": "assets/photos/csaladi-fotozas-302.webp",
           "index": 302,
           "width": 2048,
@@ -503,6 +503,14 @@
         {
           "category": "portre-fotozas",
           "title": "Portréfotózás",
+          "file": "assets/photos/portre-fotozas-362.webp",
+          "index": 362,
+          "width": 2048,
+          "height": 1367
+        },
+        {
+          "category": "portre-fotozas",
+          "title": "Portréfotózás",
           "file": "assets/photos/portre-fotozas-291.webp",
           "index": 291,
           "width": 1772,
@@ -513,14 +521,6 @@
           "title": "Portréfotózás",
           "file": "assets/photos/portre-fotozas-347.webp",
           "index": 347,
-          "width": 2048,
-          "height": 1367
-        },
-        {
-          "category": "portre-fotozas",
-          "title": "Portréfotózás",
-          "file": "assets/photos/portre-fotozas-362.webp",
-          "index": 362,
           "width": 2048,
           "height": 1367
         },
@@ -581,14 +581,6 @@
         {
           "category": "rendezveny-fotozas",
           "title": "Rendezvény- és iskolai fotózás",
-          "file": "assets/photos/rendezveny-fotozas-208.webp",
-          "index": 208,
-          "width": 2048,
-          "height": 1365
-        },
-        {
-          "category": "rendezveny-fotozas",
-          "title": "Rendezvény- és iskolai fotózás",
           "file": "assets/photos/rendezveny-fotozas-150.webp",
           "index": 150,
           "width": 2048,
@@ -599,14 +591,6 @@
           "title": "Rendezvény- és iskolai fotózás",
           "file": "assets/photos/rendezveny-fotozas-202.webp",
           "index": 202,
-          "width": 2048,
-          "height": 1367
-        },
-        {
-          "category": "rendezveny-fotozas",
-          "title": "Rendezvény- és iskolai fotózás",
-          "file": "assets/photos/rendezveny-fotozas-276.webp",
-          "index": 276,
           "width": 2048,
           "height": 1367
         }
@@ -625,16 +609,16 @@
     {
       "category": "eskuvoi-fotozas",
       "title": "Esküvői fotózás",
-      "file": "assets/photos/eskuvoi-fotozas-153.webp",
-      "index": 153,
+      "file": "assets/photos/eskuvoi-fotozas-266.webp",
+      "index": 266,
       "width": 2048,
       "height": 1367
     },
     {
       "category": "eskuvoi-fotozas",
       "title": "Esküvői fotózás",
-      "file": "assets/photos/eskuvoi-fotozas-266.webp",
-      "index": 266,
+      "file": "assets/photos/eskuvoi-fotozas-153.webp",
+      "index": 153,
       "width": 2048,
       "height": 1367
     },
@@ -673,16 +657,16 @@
     {
       "category": "paros-fotozas",
       "title": "Páros fotózás",
-      "file": "assets/photos/paros-fotozas-154.webp",
-      "index": 154,
+      "file": "assets/photos/paros-fotozas-180.webp",
+      "index": 180,
       "width": 2048,
       "height": 1367
     },
     {
       "category": "paros-fotozas",
       "title": "Páros fotózás",
-      "file": "assets/photos/paros-fotozas-180.webp",
-      "index": 180,
+      "file": "assets/photos/paros-fotozas-154.webp",
+      "index": 154,
       "width": 2048,
       "height": 1367
     },
@@ -715,6 +699,14 @@
       "title": "Páros fotózás",
       "file": "assets/photos/paros-fotozas-337.webp",
       "index": 337,
+      "width": 2048,
+      "height": 1367
+    },
+    {
+      "category": "paros-fotozas",
+      "title": "Páros fotózás",
+      "file": "assets/photos/ujszulott-fotozas-155.webp",
+      "index": 155,
       "width": 2048,
       "height": 1367
     },
@@ -753,8 +745,8 @@
     {
       "category": "ujszulott-fotozas",
       "title": "Újszülött- és babafotózás",
-      "file": "assets/photos/ujszulott-fotozas-155.webp",
-      "index": 155,
+      "file": "assets/photos/ujszulott-fotozas-342.webp",
+      "index": 342,
       "width": 2048,
       "height": 1367
     },
@@ -833,14 +825,6 @@
     {
       "category": "ujszulott-fotozas",
       "title": "Újszülött- és babafotózás",
-      "file": "assets/photos/ujszulott-fotozas-342.webp",
-      "index": 342,
-      "width": 2048,
-      "height": 1367
-    },
-    {
-      "category": "ujszulott-fotozas",
-      "title": "Újszülött- és babafotózás",
       "file": "assets/photos/ujszulott-fotozas-355.webp",
       "index": 355,
       "width": 2048,
@@ -867,6 +851,14 @@
       "title": "Újszülött- és babafotózás",
       "file": "assets/photos/ujszulott-fotozas-358.webp",
       "index": 358,
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "category": "csaladi-fotozas",
+      "title": "Családi fotózás",
+      "file": "assets/photos/csaladi-fotozas-301.webp",
+      "index": 301,
       "width": 2048,
       "height": 1365
     },
@@ -1041,14 +1033,6 @@
     {
       "category": "csaladi-fotozas",
       "title": "Családi fotózás",
-      "file": "assets/photos/csaladi-fotozas-301.webp",
-      "index": 301,
-      "width": 2048,
-      "height": 1365
-    },
-    {
-      "category": "csaladi-fotozas",
-      "title": "Családi fotózás",
       "file": "assets/photos/csaladi-fotozas-302.webp",
       "index": 302,
       "width": 2048,
@@ -1089,6 +1073,14 @@
     {
       "category": "portre-fotozas",
       "title": "Portréfotózás",
+      "file": "assets/photos/portre-fotozas-362.webp",
+      "index": 362,
+      "width": 2048,
+      "height": 1367
+    },
+    {
+      "category": "portre-fotozas",
+      "title": "Portréfotózás",
       "file": "assets/photos/portre-fotozas-291.webp",
       "index": 291,
       "width": 1772,
@@ -1099,14 +1091,6 @@
       "title": "Portréfotózás",
       "file": "assets/photos/portre-fotozas-347.webp",
       "index": 347,
-      "width": 2048,
-      "height": 1367
-    },
-    {
-      "category": "portre-fotozas",
-      "title": "Portréfotózás",
-      "file": "assets/photos/portre-fotozas-362.webp",
-      "index": 362,
       "width": 2048,
       "height": 1367
     },
@@ -1161,14 +1145,6 @@
     {
       "category": "rendezveny-fotozas",
       "title": "Rendezvény- és iskolai fotózás",
-      "file": "assets/photos/rendezveny-fotozas-208.webp",
-      "index": 208,
-      "width": 2048,
-      "height": 1365
-    },
-    {
-      "category": "rendezveny-fotozas",
-      "title": "Rendezvény- és iskolai fotózás",
       "file": "assets/photos/rendezveny-fotozas-150.webp",
       "index": 150,
       "width": 2048,
@@ -1179,14 +1155,6 @@
       "title": "Rendezvény- és iskolai fotózás",
       "file": "assets/photos/rendezveny-fotozas-202.webp",
       "index": 202,
-      "width": 2048,
-      "height": 1367
-    },
-    {
-      "category": "rendezveny-fotozas",
-      "title": "Rendezvény- és iskolai fotózás",
-      "file": "assets/photos/rendezveny-fotozas-276.webp",
-      "index": 276,
       "width": 2048,
       "height": 1367
     }
