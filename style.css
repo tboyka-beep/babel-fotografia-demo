@@ -46,3 +46,12 @@
 .rail nav a{font-size:11px;letter-spacing:1.55px;line-height:1.5}
 .rail nav a:focus-visible,.rail-bottom a:focus-visible{outline:2px solid #bdd6cc;outline-offset:4px}
 @media(min-width:981px){.portfolio.section{padding-top:64px}.portfolio .section-head{margin-bottom:34px}}
+
+/* Original Facebook brand emblem, displayed as a light mark on dark chrome. */
+.rail .brand,.mobile-head .brand{display:flex;flex-direction:column;align-items:flex-start}
+.brand .brand-mark{position:relative;display:block;width:min(100%,152px);aspect-ratio:1.88;overflow:hidden;margin:0 0 15px;line-height:0;letter-spacing:0}
+.brand-mark img{position:absolute;display:block;width:131%;height:auto;max-width:none;left:-21%;top:-69.5%;filter:grayscale(1) invert(1);mix-blend-mode:screen;opacity:.94}
+.rail nav{margin-top:57px}
+@media(max-width:1050px){.brand .brand-mark{width:min(100%,142px)}}
+@media(max-width:760px){.mobile-head{padding-block:14px}.mobile-head .brand .brand-mark{width:93px;margin-bottom:8px}.mobile-head .brand{font-size:25px}.mobile-head .brand-sub{margin-top:8px}}
+@media(max-height:640px) and (min-width:761px){.rail{padding-block:25px}.rail nav{margin-top:35px;gap:14px}.rail-bottom{gap:10px}}
